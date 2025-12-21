@@ -1,5 +1,8 @@
 # Juego Piedra, Papel o Tijera (Python)
 
+# Hola mundo 
+hola como estas
+
 ## Descripción del programa
 Este proyecto consiste en un programa básico desarrollado en Python que presenta
 las opciones del juego clásico Piedra, Papel o Tijera. El código utiliza una lista
