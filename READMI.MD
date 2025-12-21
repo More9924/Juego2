@@ -1,41 +1,31 @@
 # Juego Piedra, Papel o Tijera (Python)
 
-## Descripción
-Este proyecto es un programa sencillo desarrollado en Python que presenta las
-opciones del juego clásico Piedra, Papel o Tijera. Fue creado como parte de un
-proyecto final de programación, con el objetivo de reforzar conocimientos básicos
-del lenguaje Python y la lógica de programación.
+## Descripción del programa
+Este proyecto consiste en un programa básico desarrollado en Python que presenta
+las opciones del juego clásico Piedra, Papel o Tijera. El código utiliza una lista
+para almacenar las opciones del juego y las muestra en pantalla, permitiendo
+comprender la estructura básica de un programa en Python.
 
-El programa sirve como una introducción práctica para comprender cómo funcionan
-las listas, la impresión de datos en pantalla y la estructura básica de un script
-en Python.
+## Funcionalidades principales
+- Creación y uso de una lista con las opciones del juego: roca, papel y tijera.
+- Impresión de las opciones del juego en pantalla.
+- Estructura sencilla que permite entender el funcionamiento básico del código.
+- Base para futuras mejoras como interacción con el usuario o juego contra la computadora.
 
-## Objetivo del proyecto
-El objetivo principal es aplicar conceptos básicos de programación de manera
-práctica, sentando las bases para el desarrollo de programas interactivos y juegos
-más completos en el futuro.
+## Objetivo del programa
+El objetivo del programa es aplicar los conocimientos básicos de programación en
+Python, especialmente el uso de listas, variables y la impresión de datos, como
+parte del proceso de aprendizaje en la asignatura de programación.
 
-## Funcionalidad
-- Define una lista con las opciones del juego: roca, papel y tijera.
-- Muestra las opciones disponibles del juego en pantalla.
-- Permite comprender el uso de listas y variables.
-- Funciona como base para futuras mejoras, como interacción con el usuario
-  o juego contra la computadora.
+## Datos del grupo
+- **Autor:** Danny Moreta  
+- **Materia:** Programación  
+- **Tipo de proyecto:** Proyecto final  
 
 ## Tecnologías utilizadas
 - Python 3
 
 ## Cómo ejecutar el programa
-1. Asegúrate de tener Python instalado en tu computadora.
-2. Descarga o clona el proyecto en tu equipo.
-3. Abre una terminal en la carpeta del proyecto.
-4. Ejecuta el archivo con el comando:
-## Posibles mejoras futuras
-- Permitir que el usuario elija una opción.
-- Agregar un sistema de puntuación.
-- Implementar juego contra la computadora usando números aleatorios.
-- Mejorar la experiencia del usuario con mensajes más interactivos.
-
-## Autor
-**Danny Moreta**  
-Proyecto final de programación
+1. Tener Python instalado en el equipo.
+2. Abrir una terminal en la carpeta del proyecto.
+3. Ejecutar el siguiente comando:
